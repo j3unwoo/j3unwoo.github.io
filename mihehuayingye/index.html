@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米和花影业_影视制作公司_电影投资与发行</title>
+<meta name="description" content="米和花影业是一家专注院线电影、网络剧与短剧出品的影视制作公司，提供从剧本开发、拍摄制作到投资发行的一站式服务，作品覆盖爱情、悬疑与现实主义题材。">
+<meta name="keywords" content="米和花影业,影视制作公司,电影投资,影视发行,网络剧制作">
+<meta name="theme-color" content="#1d2a3f">
+<link rel="canonical" href="https://www.mihehua-films.example/">
+<meta property="og:title" content="米和花影业_影视制作公司_电影投资与发行">
+<meta property="og:description" content="米和花影业：专注院线电影、网络剧与短剧出品，提供剧本开发、拍摄制作、投资发行一站式服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1d2a3f;
+  --brand-2:#2f4a6b;
+  --accent:#c4603f;
+  --accent-soft:#f2c8b6;
+  --paper:#f6f4f1;
+  --line:#dfd9d2;
+  --ink:#1b2027;
+  --ink-soft:#4d5663;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(29,42,63,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(29,42,63,.96);backdrop-filter:blur(8px);color:#f2efe9;border-bottom:1px solid rgba(255,255,255,.08)}
+.head-inner{display:flex;align-items:center;gap:1rem;min-height:4.4rem}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.08em;display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(196,96,63,.22)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{padding:.55rem .8rem;border-radius:8px;font-size:.94rem;color:#cfd6e0;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:#fff;background:rgba(255,255,255,.09)}
+nav.main-nav a.active{color:#fff;background:rgba(196,96,63,.28)}
+.nav-toggle{display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:10px;padding:.45rem .8rem;font-size:.9rem}
+.head-cta{background:var(--accent);color:#fff;padding:.55rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.2s;white-space:nowrap}
+.head-cta:hover{background:#a94f31;transform:translateY(-1px)}
+
+/* Hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#1d2a3f 0%,#2f4a6b 55%,#3d5b7d 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(196,96,63,.35),transparent 55%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.6rem 0 5rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:var(--accent-soft)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dbe3ee;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a94f31;transform:translateY(-2px);box-shadow:0 10px 22px rgba(196,96,63,.32)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--accent-soft);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#c3cdda}
+.hero-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;color:var(--accent-soft);letter-spacing:.06em}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.hero-card li{display:flex;gap:.7rem;font-size:.92rem;color:#e3e9f2;line-height:1.6}
+.hero-card li b{color:#fff;white-space:nowrap}
+
+/* Sections */
+section{padding:4.2rem 0}
+.sec-head{max-width:60em;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .7rem;color:var(--brand);letter-spacing:.01em}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);font-weight:700;margin-bottom:.5rem;text-transform:uppercase}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-text h3{color:var(--brand);font-size:1.15rem;margin:1.4rem 0 .5rem}
+.about-text p{color:var(--ink-soft);margin:.6rem 0}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;font-size:.82rem;color:var(--brand-2)}
+
+/* Filter / Works */
+.filters{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.filter-btn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1.1rem;font-size:.9rem;color:var(--brand-2);transition:.2s}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:0;outline:0;background:transparent;font-size:.92rem;width:12rem;color:var(--ink)}
+.search-box button{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:.35rem .9rem;font-size:.85rem}
+.search-hint{font-size:.85rem;color:var(--ink-soft);margin:-1rem 0 1.6rem}
+
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.5rem}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e6e2dd}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{position:absolute;left:.8rem;top:.8rem;background:rgba(29,42,63,.86);color:#fff;font-size:.75rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.05em}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.card-meta{font-size:.8rem;color:#8792a2;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.6rem}
+.icon-btn{background:#f7f5f2;border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--brand-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 0;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Services */
+.service-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.25s}
+.service:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.service .num{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.12em}
+.service h3{margin:.5rem 0 .6rem;color:var(--brand);font-size:1.08rem}
+.service p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:1.1rem 1.3rem;display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;transition:.22s}
+.timeline li:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.timeline .yr{font-weight:800;color:var(--brand);font-size:1rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.timeline strong{color:var(--brand)}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;transition:.25s}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news .date{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.06em}
+.news h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.news p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.news-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#8792a2}
+.link-btn{background:none;border:0;color:var(--brand-2);font-size:.84rem;padding:0;text-decoration:underline;text-underline-offset:3px}
+.link-btn:hover{color:var(--accent)}
+
+/* FAQ */
+.faq{display:grid;gap:.9rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+
+/* Contact */
+.contact{background:var(--brand);color:#e6ecf4}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#b9c5d4}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.contact-form{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1.6rem;display:grid;gap:.9rem}
+.contact-form label{font-size:.86rem;color:#c6d1de;display:block;margin-bottom:.3rem}
+.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;font-size:.93rem}
+.contact-form textarea{min-height:7rem;resize:vertical}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#93a2b5}
+.contact-form input:focus,.contact-form textarea:focus,.contact-form select:focus{outline:2px solid var(--accent-soft);border-color:transparent}
+.form-msg{font-size:.88rem;color:var(--accent-soft);min-height:1.3em}
+.info-list{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.info-list li{display:flex;gap:.9rem;align-items:flex-start;font-size:.94rem;color:#d6deea}
+.info-list b{color:#fff;display:block}
+
+/* Footer */
+.site-foot{background:#151f2e;color:#95a3b5;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.site-foot h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+.site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-foot a:hover{color:var(--accent-soft)}
+.foot-bottom{padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* Floating */
+.float-actions{position:fixed;right:1.1rem;bottom:1.4rem;display:grid;gap:.6rem;z-index:60}
+.float-btn{width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);display:grid;place-items:center;box-shadow:0 6px 18px rgba(29,42,63,.16);font-size:1rem;transition:.2s}
+.float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{position:fixed;inset:0;background:rgba(15,23,35,.62);display:none;place-items:center;padding:1.2rem;z-index:80}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{margin:0 0 .8rem;color:var(--brand)}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:.5rem 0}
+.modal .close{float:right;background:#f2efe9;border:0;width:2rem;height:2rem;border-radius:50%;font-size:1rem;color:var(--brand)}
+.modal-actions{display:flex;gap:.7rem;margin-top:1.2rem;flex-wrap:wrap}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0 3.8rem}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:var(--brand);display:none;border-top:1px solid rgba(255,255,255,.1)}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem}
+  nav.main-nav a{display:block;padding:.75rem .8rem}
+  .head-cta{display:none}
+  section{padding:3rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .float-actions{right:.7rem;bottom:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="米和花影业首页"><span class="dot" aria-hidden="true"></span>米和花影业</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#service">业务能力</a></li>
+        <li><a href="#road">发展历程</a></li>
+        <li><a href="#news">影业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <a class="head-cta" href="#contact">项目洽谈</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>米和花影业：以真诚叙事，做能被记住的<span>华语影像</span></h1>
+        <p class="lead">米和花影业成立于2013年，是一家集剧本开发、影视拍摄、后期制作、投资出品与院线发行为一体的综合性影视制作公司。十年来，我们坚持“好故事先于预算”的创作纪律，在爱情、悬疑、现实主义三大题材方向持续深耕，累计参与出品电影与网络剧三十余部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览代表作品</a>
+          <a class="btn btn-ghost" href="#contact">提交合作意向</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>13年</strong><span>行业深耕经验</span></div>
+          <div><strong>36部</strong><span>出品与联合制作</span></div>
+          <div><strong>9项</strong><span>电影节入围与奖项</span></div>
+          <div><strong>240+</strong><span>合作创作团队</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="近期上线预告">
+        <h2>近期片单速览</h2>
+        <ul>
+          <li><b>院线电影</b><span>《潮汐以北》已完成调色，预计2027年春季档上映</span></li>
+          <li><b>网络剧集</b><span>《沉默的稻穗》12集悬疑剧进入后期声音混录</span></li>
+          <li><b>短剧厂牌</b><span>“米和花·微光计划”第四季征集进行中</span></li>
+          <li><b>发行合作</b><span>东南亚与北美华语院线同步发行方案已落地</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">ABOUT MIHEHUA</span>
+      <h2>关于米和花影业</h2>
+      <p>一个由导演、编剧与制片人共同创立的影视制作公司，关注人如何在时代里做出选择。</p>
+    </div>
+    <div class="about-grid">
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="米和花影业摄影棚内的电影拍摄现场，摄影机与灯光设备正在布光" loading="lazy" width="1200" height="800">
+      </figure>
+      <div class="about-text">
+        <p>米和花影业的名字取自两位创始人的家乡意象——“米”是土地与收成，“花”是短暂却值得记录的盛开。我们相信影像的力量不在于奇观的堆叠，而在于把普通人的处境拍得足够准确、足够诚实。</p>
+        <h3>以剧本为起点的创制流程</h3>
+        <p>公司自建剧本中心，签约与常驻编剧十七位，实行“立项三读”制度：故事大纲、分场剧本、拍摄本三次集体审读，未通过者不进入预算环节。这套流程让我们在过去五年把项目开发周期平均压缩了三成，也显著降低了拍摄期的返工率。</p>
+        <h3>制片管理与成本控制</h3>
+        <p>从勘景、选角、通告排布到后期底片管理，米和花影业建立了完整的数字化制片看板。制片人可实时查看每组场次的完成度与预算消耗曲线，合作方可以在授权范围内查看项目进度仪表，让电影投资的每一笔支出都有迹可循。</p>
+        <h3>发行与海外通路</h3>
+        <p>我们与主流流媒体平台、院线发行方及多家海外版权代理保持长期合作，覆盖泰国、马来西亚、新加坡与北美华语市场的院线与点播渠道，帮助中小体量的优质作品找到合适的观众。</p>
+        <div class="tag-row">
+          <span class="tag">院线电影出品</span>
+          <span class="tag">网络剧制作</span>
+          <span class="tag">短剧厂牌</span>
+          <span class="tag">剧本开发</span>
+          <span class="tag">影视投资</span>
+          <span class="tag">海外发行</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">WORKS</span>
+      <h2>代表作品与近期片单</h2>
+      <p>按题材筛选或直接搜索片名，查看米和花影业参与出品与制作的电影、剧集与短剧项目。</p>
+    </div>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="film">院线电影</button>
+      <button class="filter-btn" data-filter="series">网络剧集</button>
+      <button class="filter-btn" data-filter="short">短剧</button>
+      <div class="search-box">
+        <label for="workSearch" class="skip">搜索作品</label>
+        <input id="workSearch" type="search" placeholder="搜索片名或题材" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+    <p class="search-hint" id="searchHint" aria-live="polite">当前展示全部 6 个作品项目。</p>
+
+    <div class="work-grid" id="workGrid">
+      <article class="card" data-type="film" data-keywords="潮汐以北 爱情 海岸 院线电影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="电影《潮汐以北》海边拍摄剧照，浪花拍打礁石" loading="lazy" width="800" height="500">
+          <span class="badge">院线电影</span>
+        </div>
+        <div class="card-body">
+          <h3>《潮汐以北》</h3>
+          <p>一对因渔船事故分离的父女，在北方小岛重逢。以克制的镜头讲述和解，已完成全部后期制作。</p>
+          <div class="card-meta">爱情 / 剧情 · 2027 春季档 · 出品与制作</div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="128">♥ 点赞 <span class="count">128</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="series" data-keywords="沉默的稻穗 悬疑 农村 网络剧">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="悬疑网络剧《沉默的稻穗》稻田场景剧照，黄昏时分的金黄稻田" loading="lazy" width="800" height="500">
+          <span class="badge">网络剧集</span>
+        </div>
+        <div class="card-body">
+          <h3>《沉默的稻穗》</h3>
+          <p>十二集乡村悬疑剧，一桩二十年前的水渠事故牵出两个家庭的隐秘账本，正在声音混录阶段。</p>
+          <div class="card-meta">悬疑 / 现实主义 · 12集 · 联合出品</div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="96">♥ 点赞 <span class="count">96</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="film" data-keywords="第三排座位 现实 教育 院线电影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="现实主义院线电影《第三排座位》影院座椅场景剧照" loading="lazy" width="800" height="500">
+          <span class="badge">院线电影</span>
+        </div>
+        <div class="card-body">
+          <h3>《第三排座位》</h3>
+          <p>县中教师与复读生的双向成长故事，取材自多所乡镇中学的真实访谈，2026年已公映并获两个电影节提名。</p>
+          <div class="card-meta">现实 / 成长 · 2026 公映 · 联合制作</div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="174">♥ 点赞 <span class="count">174</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="series" data-keywords="深夜面馆 都市 温情 网络剧">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="都市温情网络剧《深夜面馆》夜间小店场景剧照" loading="lazy" width="800" height="500">
+          <span class="badge">网络剧集</span>
+        </div>
+        <div class="card-body">
+          <h3>《深夜面馆》</h3>
+          <p>每集一位客人的城市夜归人故事，以食物为线索串联八段人生切片，2026年上线并获得平台年度口碑推荐。</p>
+          <div class="card-meta">都市 / 温情 · 8集 · 出品</div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="142">♥ 点赞 <span class="count">142</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="short" data-keywords="微光计划 短剧 新导演 扶持">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="米和花影业微光计划短剧拍摄现场，导演正在监视器前指导" loading="lazy" width="800" height="500">
+          <span class="badge">短剧</span>
+        </div>
+        <div class="card-body">
+          <h3>微光计划·第四季</h3>
+          <p>面向青年导演的短剧扶持项目，单部15分钟，已产出11部作品，其中3部被长片化立项。</p>
+          <div class="card-meta">短剧 / 新导演扶持 · 持续征集 · 出品</div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="63">♥ 点赞 <span class="count">63</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-type="short" data-keywords="城市折叠 短剧 科幻 悬疑">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?auto=format&fit=crop&w=800&q=70" alt="短剧《城市折叠》夜间城市街道取景剧照" loading="lazy" width="800" height="500">
+          <span class="badge">短剧</span>
+        </div>
+        <div class="card-body">
+          <h3>《城市折叠》</h3>
+          <p>六集竖屏短剧，一名外卖骑手发现自己每天都在同一小时里重复相遇，轻科幻外壳下讨论城市孤独感。</p>
+          <div class="card-meta">短剧 / 轻科幻 · 6集 · 制作</div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="88">♥ 点赞 <span class="count">88</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="emptyState" hidden>没有找到匹配的作品，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="service" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">CAPABILITY</span>
+      <h2>米和花影业的业务能力</h2>
+      <p>从一纸大纲到银幕放映，我们把影视制作拆成可管理、可复盘的六个环节，每个环节都有明确的交付标准。</p>
+    </div>
+    <div class="service-grid">
+      <article class="service">
+        <span class="num">01</span>
+        <h3>剧本开发与评估</h3>
+        <p>剧本中心常驻十七位编剧，提供题材研究、人物小传、分场剧本与拍摄本的全流程写作支持，并出具可执行的市场评估报告。</p>
+      </article>
+      <article class="service">
+        <span class="num">02</span>
+        <h3>影视投资与资金监管</h3>
+        <p>面向机构与个人投资者开放单片或片单投资份额，采用第三方共管账户与分阶段拨付机制，月度出具资金使用明细。</p>
+      </article>
+      <article class="service">
+        <span class="num">03</span>
+        <h3>实景拍摄与制片管理</h3>
+        <p>自建制片看板系统管理通告、场次完成率与预算曲线，长期合作摄影、美术、灯光团队超过二十组，可快速组建剧组。</p>
+      </article>
+      <article class="service">
+        <span class="num">04</span>
+        <h3>后期制作与声音设计</h3>
+        <p>具备剪辑、调色、视效与混录的完整后期能力，声音设计团队擅长用环境声构建现实主义质感，缩短定剪到交付的周期。</p>
+      </article>
+      <article class="service">
+        <span class="num">05</span>
+        <h3>院线与平台发行</h3>
+        <p>与院线发行方、主流流媒体平台建立长期档期协作，制定分账与点播窗口策略，并为小体量作品设计长尾放映方案。</p>
+      </article>
+      <article class="service">
+        <span class="num">06</span>
+        <h3>海外版权与节展报送</h3>
+        <p>联合海外版权代理覆盖东南亚与北美华语院线，负责字幕本地化、节展选报送与海外媒体沟通，帮助作品走得更远。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="road" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">MILESTONES</span>
+      <h2>发展历程</h2>
+      <p>十三年间，米和花影业从一间只做剧本的小工作室，成长为具备完整产业链能力的影视制作公司。</p>
+    </div>
+    <ol class="timeline">
+      <li><span class="yr">2013</span><p><strong>公司成立。</strong>三名创始人以剧本工作室形式起步，承接短片与广告剧本创作，完成第一部自筹短片《春耕》。</p></li>
+      <li><span class="yr">2016</span><p><strong>首部院线电影立项。</strong>现实主义题材长片《第三排座位》启动开发，建立“立项三读”制度。</p></li>
+      <li><span class="yr">2019</span><p><strong>成立后期中心。</strong>自建调色与混录空间，实现剪辑到交付的内部闭环，同年参与制作网络剧五部。</p></li>
+      <li><span class="yr">2022</span><p><strong>推出微光计划。</strong>面向青年导演的短剧扶持项目启动，首批作品在平台获得超过两亿次播放。</p></li>
+      <li><span class="yr">2024</span><p><strong>拓展海外发行。</strong>与东南亚及北美版权代理签约，多部作品实现海外院线与点播同步上线。</p></li>
+      <li><span class="yr">2026</span><p><strong>片单升级。</strong>《第三排座位》公映并获两个电影节提名，《潮汐以北》完成调色，《沉默的稻穗》进入后期混录。</p></li>
+    </ol>
+  </section>
+
+  <section id="news" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">NEWS</span>
+      <h2>影业资讯</h2>
+      <p>米和花影业的项目进展、行业观察与创作手记。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news">
+        <span class="date">2026 / 11 / 26</span>
+        <h3>《潮汐以北》完成全片调色，进入国际版字幕制作</h3>
+        <p>影片以北方渔村为背景，摄影指导采用大量自然光与手持镜头。调色阶段确立了低饱和暖调方案，国际版字幕已交由专业团队本地化，为海外院线放映做准备。</p>
+        <div class="news-foot">
+          <span>项目进展</span>
+          <button class="link-btn share-btn" data-title="《潮汐以北》完成全片调色">复制链接</button>
+        </div>
+      </article>
+      <article class="news">
+        <span class="date">2026 / 10 / 14</span>
+        <h3>微光计划第四季开启征集，新增纪录片方向</h3>
+        <p>本季短剧扶持计划在原有的剧情短片之外新增纪录片单元，面向记录城市日常的非虚构创作者开放，单部时长控制在十五分钟，入选作品由米和花影业提供全流程制作支持。</p>
+        <div class="news-foot">
+          <span>厂牌动态</span>
+          <button class="link-btn share-btn" data-title="微光计划第四季开启征集">复制链接</button>
+        </div>
+      </article>
+      <article class="news">
+        <span class="date">2026 / 09 / 08</span>
+        <h3>影视投资新变化：中小体量作品的窗口期正在打开</h3>
+        <p>从今年院线排片与平台分账的数据看，三千万元以下成本的作品正在获得更稳定的放映空间。米和花影业在制作端坚持控制规模，把资源集中在前期的剧本打磨与演员匹配上。</p>
+        <div class="news-foot">
+          <span>行业观察</span>
+          <button class="link-btn share-btn" data-title="中小体量作品的窗口期正在打开">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>关于投资合作、项目投稿与发行对接的常见咨询，点击问题展开查看。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向米和花影业提交电影或剧本项目？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>请通过页面底部的合作联系表单提交项目名称、梗概、主创简历与预算区间。剧本中心在收到完整材料后十个工作日内完成初评，初评通过的提案会安排一次线上或线下沟通。我们不接受未附带故事梗概的直接剧本投递。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">参与影视投资的最低份额和退出机制是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>单片投资的最低份额依据项目总预算设定，一般不低于总预算的百分之五。资金进入第三方共管账户，按筹备、开机、后期三个阶段拨付。退出机制包括票房与平台分账分成、版权衍生收益分成，合同中对优先回收顺序有明确约定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">作品完成后能否获得海外发行支持？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。米和花影业与东南亚和北美多家版权代理保持合作，能够为符合条件的作品提供国际版字幕制作、节展报送与海外渠道对接。是否支持海外发行会在项目立项阶段根据题材与预算共同评估。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">微光计划的扶持标准和周期是多久？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>微光计划每年面向青年导演开放一到两期征集，入选作品需在十二周内完成从筹备到成片的全部流程。米和花影业提供设备、场地、后期与发行支持，创作方向由导演自主决定，成片版权按双方约定比例共享。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CONTACT</span>
+        <h2>合作联系</h2>
+        <p>电影项目合作、影视投资咨询、发行与广告合作，欢迎通过以下方式与我们取得联系。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div>
+            <label for="cname">联系人姓名</label>
+            <input id="cname" name="name" type="text" placeholder="请填写您的姓名" required>
+          </div>
+          <div>
+            <label for="ctype">合作类型</label>
+            <select id="ctype" name="type">
+              <option>影视投资合作</option>
+              <option>剧本与项目投稿</option>
+              <option>发行与渠道合作</option>
+              <option>商业广告与品牌合作</option>
+            </select>
+          </div>
+          <div>
+            <label for="ccontact">联系方式</label>
+            <input id="ccontact" name="contact" type="text" placeholder="手机号或邮箱" required>
+          </div>
+          <div>
+            <label for="cmsg">需求说明</label>
+            <textarea id="cmsg" name="message" placeholder="请简要描述项目背景、预算区间与期望时间"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交合作意向</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+        <div>
+          <ul class="info-list">
+            <li><span>📍</span><div><b>公司地址</b>米和花影业创作中心（二环西路201号）</div></li>
+            <li><span>✉</span><div><b>商务邮箱</b>business@mihehua-films.example</div></li>
+            <li><span>☎</span><div><b>合作热线</b>工作日 9:30–18:30 接待咨询</div></li>
+            <li><span>🎬</span><div><b>投稿通道</b>剧本与短剧项目统一通过表单提交，初评周期十个工作日</div></li>
+            <li><span>🕘</span><div><b>开放时间</b>每周一至周五，制片看板远程会议可按需预约</div></li>
+          </ul>
+          <p style="color:#b9c5d4;font-size:.9rem;margin-top:1.4rem">米和花影业坚持透明合作：所有投资协议均附带资金监管条款，所有项目合作均签署明确的版权与署名约定，欢迎在正式签约前进行实地考察与团队面谈。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>米和花影业</h3>
+        <p style="margin:0">专注院线电影、网络剧与短剧出品，提供剧本开发、拍摄制作、投资发行的一站式服务。米和花影业愿与每一位创作者和投资者，一起把值得讲述的故事送到银幕上。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#service">业务能力</a></li>
+          <li><a href="#news">影业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作方向</h3>
+        <ul>
+          <li><a href="#contact">影视投资合作</a></li>
+          <li><a href="#contact">剧本项目投稿</a></li>
+          <li><a href="#contact">发行渠道对接</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 米和花影业 · 影视制作与投资出品</span>
+      <span>关键词：米和花影业 / 影视制作公司 / 电影投资与发行</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <button class="float-btn" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">项目详情</h3>
+    <p id="modalBody">米和花影业项目资料加载中。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = mainNav.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 作品筛选与搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentFilter === 'all') || (card.dataset.type === currentFilter);
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    searchHint.textContent = '当前展示 ' + visible + ' 个作品项目' + (q ? '（关键词：' + q + '）' : '') + '。';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilters();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilters);
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♥ 点赞 ') + '<span class="count">' + (liked ? n + 1 : n - 1) + '</span>';
+      showToast(liked ? '已点赞，感谢支持米和花影业' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制：' + (btn.dataset.title || '米和花影业'));
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接已生成：' + url);
+      }
+      var old = btn.textContent;
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = old; }, 1600);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 联系表单反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var contact = document.getElementById('ccontact').value.trim();
+    if(!name || !contact){
+      formMsg.textContent = '请填写联系人姓名与联系方式后再提交。';
+      return;
+    }
+    formMsg.textContent = '提交成功！米和花影业商务团队将在两个工作日内与您联系。';
+    form.reset();
+    showToast('合作意向已提交');
+  });
+
+  /* 弹窗（项目详情/帮助提示） */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "米和花影业",
+  "alternateName": "Mihehua Films",
+  "url": "https://www.mihehua-films.example/",
+  "logo": "https://www.mihehua-films.example/logo.png",
+  "description": "米和花影业是一家专注院线电影、网络剧与短剧出品的影视制作公司，提供剧本开发、拍摄制作、投资发行一站式服务。",
+  "foundingDate": "2013",
+  "email": "business@mihehua-films.example",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "二环西路201号 米和花影业创作中心",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.mihehua-films.example/news",
+    "https://www.mihehua-films.example/works"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "米和花影业官网",
+  "url": "https://www.mihehua-films.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mihehua-films.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
